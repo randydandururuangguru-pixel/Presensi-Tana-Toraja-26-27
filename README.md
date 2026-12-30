@@ -1,1 +1,0 @@
-# Presensi-Tana-Toraja-26-27
